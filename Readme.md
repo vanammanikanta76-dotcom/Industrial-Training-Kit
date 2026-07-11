@@ -1,14 +1,14 @@
-📝 Python To-Do List
+🛠️ Industrial Toolkit
 
-A simple command-line To-Do List application built with Python. It allows users to manage daily tasks by adding, viewing, and removing tasks.
+An Industrial Toolkit built with Python that provides a collection of utility tools and calculations commonly used in industrial and engineering environments. The project is designed to simplify routine tasks and improve productivity.
 
 🚀 Features
 
-- Add new tasks
-- View all tasks
-- Mark tasks as completed
-- Delete tasks
-- Simple command-line interface
+- Unit conversion tools
+- Engineering calculations
+- Measurement utilities
+- User-friendly command-line interface
+- Fast and lightweight
 
 🛠️ Built With
 
@@ -16,33 +16,37 @@ A simple command-line To-Do List application built with Python. It allows users 
 
 📂 Project Structure
 
-Python-ToDo-List/
-├── todo.py
-├── tasks.txt
+Industrial-Toolkit/
+├── main.py
+├── tools.py
+├── requirements.txt
 └── README.md
 
-▶️ How to Run
+▶️ Installation
 
 1. Clone the repository:
    
-   git clone https://github.com/your-username/Python-ToDo-List.git
+   git clone https://github.com/your-username/Industrial-Toolkit.git
 
 2. Navigate to the project folder:
    
-   cd Python-ToDo-List
+   cd Industrial-Toolkit
 
-3. Run the program:
+3. Install dependencies (if required):
    
-   python todo.py
+   pip install -r requirements.txt
 
-📋 Example
+4. Run the application:
+   
+   python main.py
 
-===== TO-DO LIST =====
-1. Add Task
-2. View Tasks
-3. Mark Task as Completed
-4. Delete Task
-5. Exit
+💡 Use Cases
+
+- Industrial engineering
+- Manufacturing support
+- Engineering calculations
+- Educational purposes
+- Productivity tools
 
 🤝 Contributing
 
